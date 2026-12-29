@@ -1,4 +1,3 @@
-
 # Portfolio Resume
 
 This repository contains resume data for my [portfolio website](https://giuliani-ariana.github.io).
