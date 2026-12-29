@@ -1,0 +1,9 @@
+# Ignore everything in the vault
+/*
+
+# Keep the Git configuration
+!/.gitignore
+
+# Include the Portfolio folder
+!/portfolio/
+!/portfolio/**
