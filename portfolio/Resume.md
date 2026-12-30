@@ -39,10 +39,9 @@ Creative and detail-oriented graphic designer with over 10 years of experience d
 
 ## 03 / EDUCATION
 
-### Bachelor of Science
+### Bachelor of Arts & Science
 
-**Athabasca University**  
-2026 – Present
+**Athabasca University**  | 2026 – Present
 - Relevant coursework: Web Design, Computer Science, Digital Media.
 - Developed skills in programming, visual communication, and digital technologies.
 
