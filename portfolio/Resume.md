@@ -12,6 +12,7 @@ Creative and detail-oriented graphic designer with over 10 years of experience d
 
 ## 01 / TECHNICAL SKILLS
 ---
+
 - Graphic Design
 - UI/UX Design
 - Web Design
@@ -27,6 +28,7 @@ Creative and detail-oriented graphic designer with over 10 years of experience d
 
 ## 02 / SOCIAL SKILLS
 ---
+
 - Communication
 - Teamwork
 - Collaboration
@@ -39,6 +41,7 @@ Creative and detail-oriented graphic designer with over 10 years of experience d
 
 ## 03 / EDUCATION
 ---
+
 ### Bachelor of Arts & Science
 
 **Athabasca University**  | 2026 – Present
@@ -47,6 +50,7 @@ Creative and detail-oriented graphic designer with over 10 years of experience d
 
 ## 04 / EXPERIENCE
 ---
+
 ### Freelance Graphic Designer
 
 **Independent** | 2021 – Present
@@ -64,6 +68,7 @@ Creative and detail-oriented graphic designer with over 10 years of experience d
 
 ## 05 / EXTRACURRICULAR ACTIVITIES
 ---
+
 ### Game Development & Design
 - Participate in game jams and collaborative creative projects.
 - Develop original game concepts, visual identities, and user interface designs.
