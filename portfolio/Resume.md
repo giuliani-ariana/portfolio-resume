@@ -11,7 +11,7 @@ Creative and detail-oriented graphic designer with over 10 years of experience d
 <!-- WEBSITE AND PRINT -->
 
 ## 01 / TECHNICAL SKILLS
-
+---
 - Graphic Design
 - UI/UX Design
 - Web Design
@@ -25,10 +25,8 @@ Creative and detail-oriented graphic designer with over 10 years of experience d
 - Figma
 - Git & GitHub
 
----
-
 ## 02 / SOCIAL SKILLS
-
+---
 - Communication
 - Teamwork
 - Collaboration
@@ -39,20 +37,16 @@ Creative and detail-oriented graphic designer with over 10 years of experience d
 - Leadership
 - Attention to Detail
 
----
-
 ## 03 / EDUCATION
-
+---
 ### Bachelor of Arts & Science
 
 **Athabasca University**  | 2026 – Present
 - Relevant coursework: Web Design, Computer Science, Digital Media.
 - Developed skills in programming, visual communication, and digital technologies.
 
----
-
 ## 04 / EXPERIENCE
-
+---
 ### Freelance Graphic Designer
 
 **Independent** | 2021 – Present
@@ -68,10 +62,8 @@ Creative and detail-oriented graphic designer with over 10 years of experience d
 - Develop promotional materials for club events and activities.
 - Collaborate with team members to maintain consistent visual branding.
 
----
-
 ## 05 / EXTRACURRICULAR ACTIVITIES
-
+---
 ### Game Development & Design
 - Participate in game jams and collaborative creative projects.
 - Develop original game concepts, visual identities, and user interface designs.
