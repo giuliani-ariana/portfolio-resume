@@ -11,7 +11,6 @@ Creative and detail-oriented graphic designer with over 10 years of experience d
 <!-- WEBSITE AND PRINT -->
 
 ## 01 / TECHNICAL SKILLS
----
 
 - Graphic Design
 - UI/UX Design
@@ -28,7 +27,6 @@ Creative and detail-oriented graphic designer with over 10 years of experience d
 
 ## 02 / SOCIAL SKILLS
 
-
 - Communication
 - Teamwork
 - Collaboration
@@ -40,7 +38,6 @@ Creative and detail-oriented graphic designer with over 10 years of experience d
 - Creative Thinking
 
 ## 03 / EDUCATION
----
 
 ### Bachelor of Arts & Science
 
@@ -49,7 +46,6 @@ Creative and detail-oriented graphic designer with over 10 years of experience d
 - Developed skills in programming, visual communication, and digital technologies.
 
 ## 04 / EXPERIENCE
----
 
 ### Freelance Graphic Designer
 
@@ -67,7 +63,6 @@ Creative and detail-oriented graphic designer with over 10 years of experience d
 - Collaborate with team members to maintain consistent visual branding.
 
 ## 05 / EXTRACURRICULAR ACTIVITIES
----
 
 ### Game Development & Design
 - Participate in game jams and collaborative creative projects.
