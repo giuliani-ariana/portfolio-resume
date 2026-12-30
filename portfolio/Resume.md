@@ -27,7 +27,7 @@ Creative and detail-oriented graphic designer with over 10 years of experience d
 - Git & GitHub
 
 ## 02 / SOCIAL SKILLS
----
+
 
 - Communication
 - Teamwork
