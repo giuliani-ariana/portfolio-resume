@@ -35,9 +35,9 @@ Creative and detail-oriented graphic designer with over 10 years of experience d
 - Problem Solving
 - Time Management
 - Adaptability
-- Creative Thinking
 - Leadership
 - Attention to Detail
+- Creative Thinking
 
 ## 03 / EDUCATION
 ---
