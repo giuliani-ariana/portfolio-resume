@@ -2,5 +2,5 @@
 Here is some information
 - Bullet Point
 
-# Additional Information
+# Additional InfoMaEOWtion
 More info here
